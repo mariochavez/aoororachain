@@ -2,8 +2,8 @@
 >
 > This project (2023) predates [RubyLLM](https://github.com/corbt/ruby_llm) and the way
 > Ruby apps chain LLM calls today. It is read-only and kept for history.
-> For the current approach see [Nexo](https://github.com/maquina-app/nexo) (agent harness)
-> and [Rails MCP Server](https://github.com/maquina-app/rails-mcp-server).
+> For the current approach see [Nexo](https://github.com/maquina-app/nexo),
+> an agent harness built on RubyLLM.
 
 # Aoororachain
 
